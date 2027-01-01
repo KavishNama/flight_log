@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+backend/flying_hours.db
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+backend/backups/
+.env
+.env.*
+!.env.example
