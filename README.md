@@ -4,6 +4,26 @@ A local-first flight logbook with a React 18 frontend and FastAPI backend. Pilot
 
 The form records date, aircraft, crew, mission, total flight time, engine/day/night categories, deck-landing time, instrument time, landings, and instrument approaches.
 
+## Screenshots
+
+These screenshots use fictional demo accounts and flight records.
+
+### Sign in
+
+![Flight Hours Ledger sign-in page](docs/screenshots/sign-in.png)
+
+### Pilot flight log
+
+![Pilot flight log dashboard](docs/screenshots/pilot-dashboard.png)
+
+### Pilot profile
+
+![Pilot profile page](docs/screenshots/pilot-profile.png)
+
+### Administrator dashboard
+
+![Administrator dashboard](docs/screenshots/admin-dashboard.png)
+
 ## Requirements
 
 - Python 3.10 or later
@@ -15,8 +35,6 @@ The form records date, aircraft, crew, mission, total flight time, engine/day/ni
 The application runs as two local processes: the API and the frontend. Keep both terminals open while using the app.
 
 ### 1. Get the source
-
-If you have access to the private GitHub repository:
 
 ```sh
 git clone https://github.com/KavishNama/flight_log.git
